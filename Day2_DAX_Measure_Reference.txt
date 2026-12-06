@@ -1,0 +1,20 @@
+POWER BI DAY 2 — DAX MEASURE REFERENCE
+
+Total Sales = SUM(FactSales[Sales])
+Total Quantity = SUM(FactSales[Quantity])
+Total Cost = SUM(FactSales[Cost])
+Total Profit = [Total Sales] - [Total Cost]
+Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
+Sales Transactions = COUNTROWS(FactSales)
+Distinct Sales IDs = DISTINCTCOUNT(FactSales[SalesID])
+Average Sales per Transaction = DIVIDE([Total Sales], [Sales Transactions], 0)
+Average Selling Price = DIVIDE([Total Sales], [Total Quantity], 0)
+
+Create each formula using Modeling > New measure.
+Format Sales, Cost and Profit as currency; Profit Margin % as percentage.
+
+Relationships (One-to-many, single direction):
+DimProduct[Product] -> FactSales[Product]
+DimRegion[Region] -> FactSales[Region]
+DimChannel[Channel] -> FactSales[Channel]
+DimDate[OrderDate] -> FactSales[OrderDate]
