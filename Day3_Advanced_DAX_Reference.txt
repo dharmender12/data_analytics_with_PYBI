@@ -1,0 +1,53 @@
+POWER BI DAY 3 – ADVANCED DAX QUICK REFERENCE
+Create these as MEASURES unless noted.
+
+BASE MEASURES
+Total Sales = SUM(FactSales[Sales])
+Total Cost = SUM(FactSales[Cost])
+Total Profit = [Total Sales] - [Total Cost]
+Total Quantity = SUM(FactSales[Quantity])
+Order Count = COUNTROWS(FactSales)
+Average Order Value = DIVIDE([Total Sales], [Order Count], 0)
+Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
+
+CALCULATE – MODIFY FILTER CONTEXT
+North Sales = CALCULATE([Total Sales], DimRegion[Region] = "North")
+Online Sales = CALCULATE([Total Sales], DimChannel[Channel] = "Online")
+Electronics Sales = CALCULATE([Total Sales], DimProduct[Category] = "Electronics")
+
+FILTER – CONDITIONAL ROW FILTER
+High Value Sales =
+CALCULATE([Total Sales],
+    FILTER(FactSales, FactSales[Sales] > 50000))
+
+REMOVEFILTERS / ALL – OVERALL COMPARISON
+All Region Sales = CALCULATE([Total Sales], REMOVEFILTERS(DimRegion))
+Region Contribution % = DIVIDE([Total Sales], [All Region Sales], 0)
+All Product Sales = CALCULATE([Total Sales], ALL(DimProduct))
+
+TIME INTELLIGENCE
+Mark DimDate as the Date table using DimDate[OrderDate].
+Relationship: DimDate[OrderDate] (1) -> FactSales[OrderDate] (*).
+Sales MTD = TOTALMTD([Total Sales], DimDate[OrderDate])
+Sales QTD = TOTALQTD([Total Sales], DimDate[OrderDate])
+Sales YTD = TOTALYTD([Total Sales], DimDate[OrderDate])
+Previous Year Sales =
+CALCULATE([Total Sales], SAMEPERIODLASTYEAR(DimDate[OrderDate]))
+YoY Difference = [Total Sales] - [Previous Year Sales]
+YoY Growth % = DIVIDE([YoY Difference], [Previous Year Sales], 0)
+
+CLASSROOM KPI
+Sales Target = 500000
+Target Achievement % = DIVIDE([Total Sales], [Sales Target], 0)
+Target Gap = [Sales Target] - [Total Sales]
+
+OPTIONAL CALCULATED COLUMN
+Sales Band = IF(FactSales[Sales] >= 50000, "High Value", "Regular")
+
+CHECKS
+• Use continuous dates; mark DimDate as Date table.
+• Sort MonthName by MonthNumber.
+• Use DimDate fields for date slicers and time-intelligence visuals.
+• If time-intelligence returns blank, check date relationship, date-table marking,
+  date coverage and whether prior-year transactions exist.
+• 500,000 is an illustrative classroom target, not a real business target.
