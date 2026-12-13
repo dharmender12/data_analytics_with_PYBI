@@ -1,0 +1,57 @@
+POWER BI DAY 4 – DASHBOARD DESIGN QUICK REFERENCE
+
+DESIGN BEFORE BUILDING
+• Identify audience, purpose and decisions.
+• Write 3–5 questions the dashboard must answer.
+• Sketch a wireframe before adding visuals.
+
+VISUAL HIERARCHY
+• Headline KPIs should be prominent.
+• Trends and comparisons should support the KPIs.
+• Detailed tables should not dominate unless lookup is the purpose.
+• Group related visuals together.
+
+LAYOUT
+• Use a simple grid, consistent margins and spacing.
+• Align edges of cards and charts.
+• Use whitespace to separate sections.
+• Keep titles and slicers in predictable positions.
+
+COLOUR
+• Use a restrained palette.
+• Reuse the same colour for the same category.
+• Reserve accent colour for emphasis.
+• Use status colours only when their meaning is clear.
+• Do not rely on colour alone.
+
+TYPOGRAPHY AND FORMATTING
+• Use readable font sizes and strong contrast.
+• Keep title and label styles consistent.
+• Format sales as currency, margins as percentages, counts as whole numbers.
+• Avoid unnecessary decimals, borders, shadows and long text.
+
+CHART SELECTION
+• Comparison: sorted bar/column chart.
+• Trend over time: line chart.
+• Composition: stacked bar/column for limited categories.
+• Exact lookup: table or matrix.
+• Relationship between numeric measures: scatter chart.
+• Avoid 3D charts and pie charts with many categories.
+
+KPI CARDS
+• Clear metric name.
+• Readable value and correct unit.
+• Consistent dimensions and styling.
+• Add target/prior-period context only when clearly defined.
+
+FINAL REVIEW
+□ Purpose and audience clear
+□ Main insight visible quickly
+□ Appropriate chart types
+□ Alignment and spacing consistent
+□ Colours restrained and meaningful
+□ Readable contrast and typography
+□ Number formats consistent
+□ Slicers useful and predictable
+□ No redundant visuals or decoration
+□ Every visual supports a business question

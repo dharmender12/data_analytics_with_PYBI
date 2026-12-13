@@ -1,17 +1,13 @@
-POWER BI DAY 3 – CLASS PACKAGE
-Files:
-• PowerBI_Day3_Presentation.pptx – classroom slides
-• PowerBI_Day3_Full_Trainer_Transcription.docx – detailed trainer script
-• PowerBI_Day3_Student_Assignment.docx – student task sheet
-• Day3_Advanced_DAX_Practice_Data.xlsx – five-table workbook
-• FactSales.csv – transaction table
-• Day3_Advanced_DAX_Reference.txt – DAX formula reference
+POWER BI DAY 4 – DASHBOARD DESIGN PRINCIPLES (5 HOURS)
+Includes:
+• PowerBI_Day4_Dashboard_Design_Presentation.pptx
+• PowerBI_Day4_Full_Trainer_Transcription.docx
+• PowerBI_Day4_Student_Assignment.docx
+• Day4_Dashboard_Design_Practice_Data.xlsx
+• FactSales.csv
+• Day4_Dashboard_Design_Quick_Reference.txt
 
-Relationships:
-DimProduct[Product] -> FactSales[Product]
-DimRegion[Region] -> FactSales[Region]
-DimChannel[Channel] -> FactSales[Channel]
-DimDate[OrderDate] -> FactSales[OrderDate]
-All are one-to-many, single direction from dimension to fact.
-Synthetic data is for classroom practice only. Sales Target 500,000 is illustrative.
-No PBIX file is included; create and save it in Power BI Desktop after importing the workbook.
+This version replaces the earlier Day 4 focus on interactive report features.
+It is dedicated to dashboard purpose, hierarchy, layout, alignment, whitespace,
+colour, typography, chart selection, KPI cards and design review.
+No PBIX file is included; learners build the dashboard in Power BI Desktop.
