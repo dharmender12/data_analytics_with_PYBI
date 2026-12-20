@@ -1,13 +1,9 @@
-POWER BI DAY 4 – DASHBOARD DESIGN PRINCIPLES (5 HOURS)
-Includes:
-• PowerBI_Day4_Dashboard_Design_Presentation.pptx
-• PowerBI_Day4_Full_Trainer_Transcription.docx
-• PowerBI_Day4_Student_Assignment.docx
-• Day4_Dashboard_Design_Practice_Data.xlsx
-• FactSales.csv
-• Day4_Dashboard_Design_Quick_Reference.txt
-
-This version replaces the earlier Day 4 focus on interactive report features.
-It is dedicated to dashboard purpose, hierarchy, layout, alignment, whitespace,
-colour, typography, chart selection, KPI cards and design review.
-No PBIX file is included; learners build the dashboard in Power BI Desktop.
+POWER BI DAY 6 CAPSTONE PACKAGE
+Includes: presentation, full trainer transcription, student assignment, practice Excel workbook, raw CSV, DAX quick reference.
+Model relationships:
+DimProduct[ProductID] -> FactSales[ProductID]
+DimRegion[RegionID] -> FactSales[RegionID]
+DimChannel[ChannelID] -> FactSales[ChannelID]
+DimCustomer[CustomerID] -> FactSales[CustomerID]
+DimDate[Date] -> FactSales[OrderDate]
+Create one-to-many relationships with dimensions on the one side. The raw table intentionally includes one duplicate transaction and three blank DiscountRate values. Synthetic classroom data only.

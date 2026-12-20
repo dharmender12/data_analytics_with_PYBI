@@ -1,0 +1,18 @@
+DAY 6 DAX QUICK REFERENCE
+
+Total Sales = SUM(FactSales[Sales])
+Total Cost = SUM(FactSales[Cost])
+Total Profit = [Total Sales] - [Total Cost]
+Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
+Total Quantity = SUM(FactSales[Quantity])
+Order Count = DISTINCTCOUNT(FactSales[SalesID])
+Average Order Value = DIVIDE([Total Sales], [Order Count], 0)
+Average Selling Price = DIVIDE([Total Sales], [Total Quantity], 0)
+
+Sales LY =
+CALCULATE([Total Sales], SAMEPERIODLASTYEAR(DimDate[Date]))
+
+Sales YoY Growth % =
+DIVIDE([Total Sales] - [Sales LY], [Sales LY], 0)
+
+Mark DimDate as the date table using DimDate[Date]. Ensure the date relationship is active.
